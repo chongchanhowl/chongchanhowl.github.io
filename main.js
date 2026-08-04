@@ -221,6 +221,8 @@
     if (!container) return;
     if (!data) {
       container.innerHTML = '<div class="project-not-found"><p>数据加载失败，请稍后重试。</p><a href="work.html" class="back-link">&larr; 返回 Work</a></div>';
+      return;
+    }
     var params = new URLSearchParams(window.location.search);
     var projectId = params.get("id") || "";
     var project = null;
