@@ -31,19 +31,19 @@ var SITE_DATA = {
     {
       "id": "smart-infusion-monitor-product",
       "title": "动态输液监护系列产品",
-      "thumbnail": "images/thumb-smart-infusion-monitor-product.png"
+      "thumbnail": "images/recent-smart-infusion-monitor-product.png"
     },
     {
       "id": "respiratory-hr-ultra-wideband-monitor",
       "title": "超宽带监测项目",
-      "thumbnail": "images/thumb-respiratory-hr-ultra-wideband-monitor.png"
+      "thumbnail": "images/recent-respiratory-hr-ultra-wideband-monitor.png"
     }
   ],
   "projects": [
     {
       "id": "central-monitoring-unit-management-system-pda-version",
       "title": "病房监护管理系统——PDA端",
-      "category": "Interaction Design & UI Design",
+      "category": "Interaction Design",
       "year": "2026",
       "tags": [
         "UI设计",
@@ -51,8 +51,7 @@ var SITE_DATA = {
         "产品开发",
         "物联网",
         "体验设计",
-        "交互设计",
-        "UX"
+        "交互设计"
       ],
       "thumbnail": "images/thumb-central-monitoring-unit-management-system-pda-version.jpg",
       "contentBlocks": [
@@ -124,7 +123,7 @@ var SITE_DATA = {
     {
       "id": "smart-infusion-monitor-product",
       "title": "动态输液监护系列产品",
-      "category": "Industrial Design",
+      "category": "Product Design",
       "year": "2022-2026",
       "tags": [
         "智慧医疗",
@@ -188,6 +187,34 @@ var SITE_DATA = {
       ]
     },
     {
+      "id": "smart-urine-flow-monitor-with-app",
+      "title": "智慧尿流量监测仪与配套移动端软件",
+      "category": "Product Design",
+      "year": "2026",
+      "tags": [
+        "尿流量测量",
+        "尿流率测量",
+        "智能硬件",
+        "智慧医疗"
+      ],
+      "thumbnail": "images/thumb-smart-urine-flow-monitor-with-app.png",
+      "contentBlocks": [
+        {
+          "type": "text",
+          "text": "目前，该系列产品已完成小批量生产，正在测试中。\n我负责设产品的工业设计部分与软件界面、交互设计部分，并以产品经理身份负责组织团队开发配套的移动端软件。"
+        },
+        {
+          "type": "image",
+          "src": "images/smart-urine-flow-monitor-with-app-1.jpg"
+        }
+      ],
+      "description": "目前，该系列产品已完成小批量生产，正在测试中。\n我负责设产品的工业设计部分与软件界面、交互设计部分，并以产品经理身份负责组织团队开发配套的移动端软件。",
+      "gallery": [
+        "images/smart-urine-flow-monitor-with-app-1.jpg"
+      ],
+      "videos": []
+    },
+    {
       "id": "respiratory-hr-ultra-wideband-monitor",
       "title": "超宽带监测项目",
       "category": "Product Design",
@@ -217,39 +244,9 @@ var SITE_DATA = {
       "videos": []
     },
     {
-      "id": "smart-urine-flow-monitor-with-app",
-      "title": "智慧尿流量监测仪与配套移动端软件",
-      "category": "Industrial Design & Interaction Design",
-      "year": "2026",
-      "tags": [
-        "尿流量测量",
-        "尿流率测量",
-        "智能硬件",
-        "智慧医疗",
-        "UI",
-        "UX"
-      ],
-      "thumbnail": "images/thumb-smart-urine-flow-monitor-with-app.png",
-      "contentBlocks": [
-        {
-          "type": "text",
-          "text": "目前，该系列产品已完成小批量生产，正在测试中。\n我负责设产品的工业设计部分与软件界面、交互设计部分，并以产品经理身份负责组织团队开发配套的移动端软件。"
-        },
-        {
-          "type": "image",
-          "src": "images/smart-urine-flow-monitor-with-app-1.jpg"
-        }
-      ],
-      "description": "目前，该系列产品已完成小批量生产，正在测试中。\n我负责设产品的工业设计部分与软件界面、交互设计部分，并以产品经理身份负责组织团队开发配套的移动端软件。",
-      "gallery": [
-        "images/smart-urine-flow-monitor-with-app-1.jpg"
-      ],
-      "videos": []
-    },
-    {
       "id": "flamingo-visual-design",
       "title": "品牌更新——母婴品牌支线",
-      "category": "Graphic Design",
+      "category": "Visual Design",
       "year": "2025",
       "tags": [
         "VI",
@@ -318,7 +315,7 @@ var SITE_DATA = {
       "contentBlocks": [
         {
           "type": "text",
-          "text": "Inno Syn 是雇主面向创新生物制药前体原料与专用耗材供应开设品牌支线。\n\n我受雇主委托，负责执行了以下内容：\n1.将品类下耗材产品规格数字化建模、渲染效果图并与代理制造方沟通协调制造细节。（因产品保密细则，此部分不予展示）\n2.将原品牌标志重新进行设计。\n3.其耗材产品的包装进行设计，保持品牌调性与视觉符号上的统一。"
+          "text": "Inno Syn 是雇主面向创新生物制药前体原料与专用耗材供应品牌支线。\n\n我受雇主委托，负责执行了以下内容：\n\n1.将品类下耗材产品规格数字化建模、渲染效果图并与代理制造方沟通协调制造细节。（因产品保密细则，此部分不予展示）\n2.将原品牌标志重新进行设计。\n3.其耗材产品的包装进行设计，保持品牌调性与视觉符号上的统一。"
         },
         {
           "type": "image",
@@ -345,7 +342,7 @@ var SITE_DATA = {
           "src": "images/inno-syn-visual-design-6.png"
         }
       ],
-      "description": "Inno Syn 是雇主面向创新生物制药前体原料与专用耗材供应开设品牌支线。\n\n我受雇主委托，负责执行了以下内容：\n1.将品类下耗材产品规格数字化建模、渲染效果图并与代理制造方沟通协调制造细节。（因产品保密细则，此部分不予展示）\n2.将原品牌标志重新进行设计。\n3.其耗材产品的包装进行设计，保持品牌调性与视觉符号上的统一。",
+      "description": "Inno Syn 是雇主面向创新生物制药前体原料与专用耗材供应品牌支线。\n\n我受雇主委托，负责执行了以下内容：\n\n1.将品类下耗材产品规格数字化建模、渲染效果图并与代理制造方沟通协调制造细节。（因产品保密细则，此部分不予展示）\n2.将原品牌标志重新进行设计。\n3.其耗材产品的包装进行设计，保持品牌调性与视觉符号上的统一。",
       "gallery": [
         "images/inno-syn-visual-design-1.png",
         "images/inno-syn-visual-design-2.png",
@@ -389,7 +386,7 @@ var SITE_DATA = {
     {
       "id": "smart-infusion-control-system",
       "title": "动态输液控制系统",
-      "category": "Industrial Design",
+      "category": "Product Design",
       "year": "2023-2025",
       "tags": [
         "智慧医疗",
@@ -438,13 +435,12 @@ var SITE_DATA = {
     {
       "id": "ambulatory-bp-and-spo2-monitor",
       "title": "动态血压血氧监测仪",
-      "category": "Industrial Design",
+      "category": "Product-Design",
       "year": "2024-2025",
       "tags": [
         "产品设计",
         "智能硬件",
-        "智慧医疗",
-        "工业设计"
+        "智慧医疗"
       ],
       "thumbnail": "images/thumb-ambulatory-bp-and-spo2-monitor.png",
       "contentBlocks": [
@@ -572,7 +568,7 @@ var SITE_DATA = {
     {
       "id": "ecg-patch-concept-design",
       "title": "基于再生材料的柔性心电贴概念设计",
-      "category": "Concept Design & Practice",
+      "category": "Concept Design",
       "year": "2023",
       "tags": [
         "概念设计",
@@ -634,10 +630,10 @@ var SITE_DATA = {
       "contentBlocks": [
         {
           "type": "text",
-          "text": "动态无线生命体征监测系列包含以下几款产品：\n1.穿戴式血氧脉搏监测仪\n2.持续测量电子体温计\n3.持续测量电子体温计（探头版）\n4.动态血压计\n5.动态血压血氧监测仪\n\n您可以在项目中具体查看它们。"
+          "text": "动态无线生命体征监测系列包含以下几款产品：\n1.穿戴式血氧脉搏监测仪\n2.持续测量电子体温计\n3.持续测量电子体温计（探头版）\n4.动态血压计\n5.动态血压血氧监测仪"
         }
       ],
-      "description": "动态无线生命体征监测系列包含以下几款产品：\n1.穿戴式血氧脉搏监测仪\n2.持续测量电子体温计\n3.持续测量电子体温计（探头版）\n4.动态血压计\n5.动态血压血氧监测仪\n\n您可以在项目中具体查看它们。",
+      "description": "动态无线生命体征监测系列包含以下几款产品：\n1.穿戴式血氧脉搏监测仪\n2.持续测量电子体温计\n3.持续测量电子体温计（探头版）\n4.动态血压计\n5.动态血压血氧监测仪",
       "gallery": [],
       "videos": []
     },
@@ -657,10 +653,10 @@ var SITE_DATA = {
       "contentBlocks": [
         {
           "type": "text",
-          "text": "智慧输液系列由4款产品构成，主要分为动态输液监护和动态输液控制系统两大系列。\n\n动态输液监护系列产品的核心功能为实时监测当前输液状态和滴速，产品多为轻量化，学习成本低，可快速部署。\n动态输液控制系统则可以预设或自动控制输液滴速，在监护的基础上可以做到主动干预，主动调整。\n\n您可以在项目中具体查看它们。"
+          "text": "智慧输液系列由多款产品构成，主要分为动态输液监护和动态输液控制系统两大系列以满足医院数字化、智慧病房的需求。\n\n动态输液监护系列产品的核心功能为实时监测当前输液状态和滴速，产品多为轻量化，学习成本低，可快速部署。\n\n动态输液控制系统则可以预设或自动控制输液滴速，在监护的基础上可以做到主动干预，主动调整。"
         }
       ],
-      "description": "智慧输液系列由4款产品构成，主要分为动态输液监护和动态输液控制系统两大系列。\n\n动态输液监护系列产品的核心功能为实时监测当前输液状态和滴速，产品多为轻量化，学习成本低，可快速部署。\n动态输液控制系统则可以预设或自动控制输液滴速，在监护的基础上可以做到主动干预，主动调整。\n\n您可以在项目中具体查看它们。",
+      "description": "智慧输液系列由多款产品构成，主要分为动态输液监护和动态输液控制系统两大系列以满足医院数字化、智慧病房的需求。\n\n动态输液监护系列产品的核心功能为实时监测当前输液状态和滴速，产品多为轻量化，学习成本低，可快速部署。\n\n动态输液控制系统则可以预设或自动控制输液滴速，在监护的基础上可以做到主动干预，主动调整。",
       "gallery": [],
       "videos": []
     },
@@ -778,23 +774,36 @@ var SITE_DATA = {
     "introEn": [
       "Hello, my name is Zhenghao Zhong, currently residing in Nanning. I graduated from Shanghai Maritime University in 2021, earning a Bachelor of Engineering degree in Industrial Design.\nI possess a keen interest in analyzing the functionality, form, and experience of products across different mediums, along with their underlying emotional attributes and background cultures. Throughout the design process, I aim to balance aesthetic science with a systematic workflow, approaching different design approaches and expansive cultural concepts with an open-minded lens.\nFurthermore, I maintain a continuous focus on current consumer trends and modern cultural shifts, aligning myself with healthy and sustainable design values."
     ],
-    "bodyExtra": "",
+    "bodyExtra": "My work sits at the intersection of functional design and hands-on making. I render in KeyShot and Blender, prototype in the workshop, and sometimes just build things because the idea wouldn't leave me alone.",
     "skills": [
       "KeyShot",
+      "Blender",
       "Rhino",
-      "Photoshop",
-      "Illustrator",
-      "Handmade",
-      "3D Printing"
+      "SolidWorks",
+      "Figma",
+      "3D Printing",
+      "Woodworking"
     ],
     "contact": {
       "heading": "Contact",
-      "lead": "Have a uncertain project in mind , or just want to talk about something cool?",
+      "lead": "Have a project in mind, or just want to talk about making things?",
       "email": "chongchanhowl@qq.com",
       "links": [
         {
+          "label": "Behance",
+          "url": "#"
+        },
+        {
+          "label": "Dribbble",
+          "url": "#"
+        },
+        {
+          "label": "Instagram",
+          "url": "#"
+        },
+        {
           "label": "GitHub",
-          "url": "https://github.com/chongchanhowl"
+          "url": "#"
         }
       ]
     },
