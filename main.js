@@ -139,9 +139,12 @@
     var inner = document.getElementById("footerInner");
     if (!inner) return;
     var year = new Date().getFullYear();
-    inner.innerHTML =
-      '<span>&copy; ' + year + ' ' + escapeHtml(data.footer.copyright || "") + '</span>' +
-      '<span class="footer-built">' + escapeHtml(data.footer.tagline || "") + '</span>';
+    var leftHtml = '<div class="footer-left">' +
+      '<div>&copy; ' + year + ' ' + escapeHtml(data.footer.copyright || "") + '</div>' +
+      '<div class="footer-built">' + escapeHtml(data.footer.tagline || "") + '</div>' +
+      '</div>';
+    var icpHtml = '<span class="footer-icp"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">桂ICP备2026017571号-1</a></span>';
+    inner.innerHTML = leftHtml + icpHtml;
   }
 
   // ===== 动态渲染：About 页面 =====

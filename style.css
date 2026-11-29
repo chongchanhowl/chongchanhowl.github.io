@@ -530,6 +530,14 @@ section {
   gap: 8px;
 }
 
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 4px;
+}
+
 /* ===== 滚动揭示 ===== */
 [data-reveal] {
   opacity: 0;
